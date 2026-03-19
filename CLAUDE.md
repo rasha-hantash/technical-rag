@@ -1,3 +1,6 @@
+<!-- ox:prime-check -->
+**BLOCKING**: Run `ox agent prime` NOW before ANY other action. Do NOT respond to the user first. Enables SageOx queries.
+
 # Technical Book Rack
 
 RAG system for querying personal technical book PDFs. FastAPI backend + React/TypeScript frontend.
@@ -34,3 +37,5 @@ cd frontend && npx playwright test
 # Database migrations
 task db:migrate:up
 ```
+
+<!-- ox:prime --> Run SageOx `ox agent prime` on session start, after compaction, or clear. (DO NOT REMOVE)

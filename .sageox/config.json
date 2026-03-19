@@ -1,0 +1,11 @@
+{
+  "config_version": "2",
+  "repo_id": "repo_019d0840-46e0-73fb-a11c-aea671682817",
+  "repo_remote_hashes": [
+    "sha256:6a2504589098fcda439c1e66410e45b9d61a667d553176d3b6961d0bdd5c0d8a"
+  ],
+  "team_id": "team_fv3r5fimg0",
+  "team_name": "Rasha Hantash's Team",
+  "endpoint": "https://sageox.ai",
+  "update_frequency_hours": 24
+}
