@@ -1,0 +1,32 @@
+{
+  "repo_id": "repo_019d0840-46e0-73fb-a11c-aea671682817",
+  "type": "git",
+  "init_at": "2026-03-19T22:38:43Z",
+  "init_by_email": "rasha.hantash01@gmail.com",
+  "init_by_name": "Rasha Hantash",
+  "repo_salt": "262a9723825c5ef821ed022543843cf27f52e46f",
+  "endpoint": "https://sageox.ai",
+  "fingerprint": {
+    "first_commit": "262a9723825c5ef821ed022543843cf27f52e46f",
+    "monthly_checkpoints": {
+      "2026-02": "262a9723825c5ef821ed022543843cf27f52e46f",
+      "2026-03": "0d47f194c8d4be1627fa21aa978838d1037040b1"
+    },
+    "ancestry_samples": [
+      "262a9723825c5ef821ed022543843cf27f52e46f",
+      "bcfb5d85320dda36be5da233a5f0db590a90e426",
+      "5f9f266aed5577b769f50db08aa91d5f746319ac",
+      "28d5a98fce25eeb59f0eef61bcffd54c2bbc32ce",
+      "61b810a55f9ae4b6957452f91e0fb515dd491982"
+    ],
+    "remote_hashes": [
+      "sha256:6a2504589098fcda439c1e66410e45b9d61a667d553176d3b6961d0bdd5c0d8a"
+    ]
+  },
+  "team_urls": {
+    "Rasha Hantash's Team": "https://git.sageox.ai/sageox-team_fv3r5fimg0/team-context.git"
+  },
+  "urls_cached_at": "2026-03-19T22:38:44Z",
+  "version": "0.4.0",
+  "updated_at": "2026-03-19T22:38:44Z"
+}
