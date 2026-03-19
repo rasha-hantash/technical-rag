@@ -1,3 +1,5 @@
+> **Archived 2026-03-17** — Implementation exceeded plan (MCP server added beyond scope)
+
 # Technical Book Rack RAG — Implementation Plan
 
 ## Context
